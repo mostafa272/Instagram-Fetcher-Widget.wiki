@@ -3,7 +3,7 @@ How to run Instagram Fetcher Widget? After installation and activation of Instag
 ![](https://github.com/mostafa272/Instagram-Fetcher-Widget/blob/master/back1.png)                        
 ![](https://github.com/mostafa272/Instagram-Fetcher-Widget/blob/master/back2.png)                             
                                    
-**1) Title:** displaying title for widget. leave it empty, If you don't like to show a title.                                               
+**1) Title:** The displayed title for widget. leave it empty, If you don't like to show a title.                                               
  
 **2) Access Token:** enter access token of your Instagram page in this field. It is a necessary parameter to work this widget. 
   
