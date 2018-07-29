@@ -1,6 +1,6 @@
 Welcome to the Instagram-Fetcher-Widget wiki!               
                                            
-The **Instagram Fetcher Widget** Shows your Instagram recent posts on your Wordpress website.
+The **Widget Instagram Fetcher** Shows your Instagram recent posts on your Wordpress website.
 It enables you to control:
 
 1) displaying the number of likes
