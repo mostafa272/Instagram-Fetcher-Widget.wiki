@@ -1,4 +1,4 @@
-How to run Instagram Fetcher Widget? After installation and activation of Instagram fetcher Widget, go to appearance->widgets. If you add an Instagram Fetcher Widget to a position, You will see it's options:                  
+How to run the Widget Instagram Fetcher? After installation and activation of the Widget Instagram fetcher, go to appearance->widgets. If you add an Widget Instagram Fetcher to a position, You will see it's options:                  
                                          
 ![](https://github.com/mostafa272/Instagram-Fetcher-Widget/blob/master/back1.png)                        
 ![](https://github.com/mostafa272/Instagram-Fetcher-Widget/blob/master/back2.png)                             
@@ -19,7 +19,7 @@ How to run Instagram Fetcher Widget? After installation and activation of Instag
 
 **8) Custom captions:** Sometimes you don't like to show same captions that you wrote for your posts on Instagram. With this field, you can write your custom captions for Instagram posts. You can separate each caption with @#. If you want to use the original captions of  your Instagram posts, leave this field blank.    
   
-**9) Limit caption words:** The captions of Instagram posts are usually very long. If you like to truncate the captions, enter number of characters that you like to show.    
+**9) Limit caption words:** The captions of Instagram posts are usually very long. If you like to truncate the captions, enter number of words that you like to show. With zero value, it truncates nothing.    
 
 **10)Images style:** Main feature of this widget is showing the images of Instagram posts. Let's apply some simple effects to images.   
 The number of likes, comments and created dates are shown when you hover on images.  
